@@ -1,0 +1,55 @@
+# =========================
+# Build / compilação C/C++
+# =========================
+build/
+*.o
+*.a
+*.so
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# =========================
+# GeTT compilado / artefactos
+# =========================
+mesh/GeTT/build/
+mesh/shared/getit_l1
+mesh/shared/getit_l2
+
+# =========================
+# Kathará / containers / runtime
+# =========================
+.kathara/
+*.log
+*.pid
+*.sock
+
+# =========================
+# Sistema operativo / editor
+# =========================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Python/cache, se existir
+# =========================
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# =========================
+# Arquivos pesados temporários
+# =========================
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+*.deb

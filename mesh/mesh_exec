@@ -1,0 +1,20 @@
+#!/bin/bash
+
+if [ $# -eq 0 ]; then
+    echo "Error: command missing"
+    exit 1
+fi
+
+background=""
+
+if [ "$1" == "-b" ]; then
+    background="&"
+    shift
+fi
+
+CMD="$@"
+
+for NODE in $(kathara list |grep dev |cut -d\  -f 4); do
+    echo "==== $NODE ===="
+    kathara exec "$NODE" -- $CMD $background
+done

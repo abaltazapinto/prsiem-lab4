@@ -1,0 +1,5 @@
+ip -6 addr add fd7a:3c9e:4b21:8f10::0/128 dev eth0
+ip -6 addr add fd7a:3c9e:4b21:8f40::1000/64 dev eth1
+route -6 add default gw fd7a:3c9e:4b21:8f40::80
+ip link set eth0 up
+ip -6 -br addr |tail -1
